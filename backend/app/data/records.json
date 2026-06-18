@@ -1,0 +1,4844 @@
+[
+  {
+    "id": "34d8dfb1-9aa5-4218-9452-9bbd34ea341b",
+    "vehicle_id": "V001",
+    "date": "2020-06-04",
+    "reading": 10580.3,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "387196ab-e7d1-4c51-ba0f-3adaa075c51e",
+    "vehicle_id": "V001",
+    "date": "2020-07-26",
+    "reading": 12216.5,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "9599d7a0-480e-4d6a-ba40-abf3283b8777",
+    "vehicle_id": "V001",
+    "date": "2020-08-22",
+    "reading": 13082.2,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "17cf7a84-7b8c-4576-b01c-c71625936e1a",
+    "vehicle_id": "V001",
+    "date": "2020-09-17",
+    "reading": 14044.5,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "fd4bae78-b6b9-4c93-827d-68eeb0bf6e8d",
+    "vehicle_id": "V001",
+    "date": "2020-10-17",
+    "reading": 15136.2,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "78e82a8d-434d-47f8-b9aa-73849e5eb187",
+    "vehicle_id": "V001",
+    "date": "2020-11-24",
+    "reading": 16354.4,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "5989cd93-5e71-4a6b-90b4-398f3091d60f",
+    "vehicle_id": "V001",
+    "date": "2021-01-02",
+    "reading": 17877.7,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "c541e3ce-582c-43a6-a055-a144d159617a",
+    "vehicle_id": "V001",
+    "date": "2021-02-28",
+    "reading": 19601.8,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "493e0b0e-beef-4893-9539-66a97a72a103",
+    "vehicle_id": "V001",
+    "date": "2021-05-02",
+    "reading": 21503.9,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "e45e714c-2670-4447-8e58-22f407403167",
+    "vehicle_id": "V001",
+    "date": "2021-05-28",
+    "reading": 22424.7,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "a26b4beb-a3e3-4bec-9e6e-15dd6a39649a",
+    "vehicle_id": "V001",
+    "date": "2021-07-27",
+    "reading": 24627.5,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "1132c1dc-7d0c-4f8c-a6ce-2912a8995ab1",
+    "vehicle_id": "V001",
+    "date": "2021-09-02",
+    "reading": 25755.3,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "8c69bec4-1729-4425-a378-5ed098c3f51a",
+    "vehicle_id": "V002",
+    "date": "2020-03-19",
+    "reading": 27136.3,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "edb0204e-7327-426c-91c1-8f1c51941fd2",
+    "vehicle_id": "V002",
+    "date": "2020-04-15",
+    "reading": 28719.2,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "0b3f4bea-9a35-45c4-868c-ec2f26e796b5",
+    "vehicle_id": "V002",
+    "date": "2020-05-24",
+    "reading": 31041.4,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "825fe585-6ce4-49e2-9f8b-89a413c18032",
+    "vehicle_id": "V002",
+    "date": "2020-07-06",
+    "reading": 34016.1,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "7f4314d1-92e4-462f-93e6-6ba3020e3973",
+    "vehicle_id": "V002",
+    "date": "2020-08-05",
+    "reading": 36037.0,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "0c6f54ae-e64b-44d2-9ddd-e315b0796dc6",
+    "vehicle_id": "V002",
+    "date": "2020-09-13",
+    "reading": 38607.0,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "a709cbf5-256c-4460-8e9c-361953bf8897",
+    "vehicle_id": "V002",
+    "date": "2020-10-14",
+    "reading": 40424.9,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "ae2de382-4fa9-4f46-b118-e2fe6e83461e",
+    "vehicle_id": "V002",
+    "date": "2020-12-02",
+    "reading": 43400.5,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "75b48e6b-19d6-4032-94dc-1c4c8dd4e69e",
+    "vehicle_id": "V002",
+    "date": "2021-01-13",
+    "reading": 45909.7,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "99c6d8ce-b302-40bc-ba49-2b2eac886e65",
+    "vehicle_id": "V003",
+    "date": "2020-01-07",
+    "reading": 15029.1,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "f9b63952-6a4b-4831-9dc0-c0cd30b0cad8",
+    "vehicle_id": "V003",
+    "date": "2020-02-21",
+    "reading": 18279.6,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "ce7aeed4-d92b-4304-957e-e6596eca776a",
+    "vehicle_id": "V003",
+    "date": "2020-03-30",
+    "reading": 21000.1,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "8d6a34f0-7fec-4c52-8eb1-039ad1683191",
+    "vehicle_id": "V003",
+    "date": "2020-05-25",
+    "reading": 25750.7,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "f11f2f5d-10f2-4e0e-8bee-8379801e5fd7",
+    "vehicle_id": "V003",
+    "date": "2020-07-14",
+    "reading": 29452.1,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "67add6d4-a36a-425a-967b-94dd44391178",
+    "vehicle_id": "V003",
+    "date": "2020-09-06",
+    "reading": 33744.2,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "5d88d88f-f51e-4aeb-8e0f-ad11dfb7105b",
+    "vehicle_id": "V003",
+    "date": "2020-10-10",
+    "reading": 35992.6,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "ea201ace-c2cd-4e5b-892b-1ec0ee30455a",
+    "vehicle_id": "V003",
+    "date": "2020-11-20",
+    "reading": 39284.4,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "74f05864-a6a2-492f-b296-8a7f45fddc82",
+    "vehicle_id": "V003",
+    "date": "2020-12-23",
+    "reading": 41790.8,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "24e7013a-0027-465e-af66-ae8e522402b6",
+    "vehicle_id": "V003",
+    "date": "2021-02-01",
+    "reading": 44638.7,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "4305477c-f1c3-452a-a5fc-2148dee093f4",
+    "vehicle_id": "V003",
+    "date": "2021-04-02",
+    "reading": 49106.5,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "afa0c2e4-fc96-4290-91bc-fe8507f99347",
+    "vehicle_id": "V003",
+    "date": "2021-05-31",
+    "reading": 53933.2,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "d2c82bf1-3b80-45c0-b383-0ad47370dcc3",
+    "vehicle_id": "V004",
+    "date": "2020-04-06",
+    "reading": 7788.8,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "ed131d23-5648-4205-9c5a-f4acd4822bb1",
+    "vehicle_id": "V004",
+    "date": "2020-05-17",
+    "reading": 8978.7,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "866fe4d4-b152-45a1-8e0f-c73aada610cf",
+    "vehicle_id": "V004",
+    "date": "2020-07-13",
+    "reading": 10718.2,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "19d665e3-ff3e-49de-a1e8-887b73cd2b43",
+    "vehicle_id": "V004",
+    "date": "2020-08-18",
+    "reading": 11940.4,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "7e2b87ac-3ee2-4a66-89d0-71bd0d944dbe",
+    "vehicle_id": "V004",
+    "date": "2020-10-14",
+    "reading": 13569.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "be2c56a2-c519-444e-a3e5-48fb850a90fc",
+    "vehicle_id": "V004",
+    "date": "2020-11-14",
+    "reading": 14395.1,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "e2415165-a1b7-4ee4-a393-d29c9991621c",
+    "vehicle_id": "V004",
+    "date": "2021-01-18",
+    "reading": 16578.4,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "292b1b68-c166-4612-843e-5a9559b450ae",
+    "vehicle_id": "V004",
+    "date": "2021-03-03",
+    "reading": 17801.8,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "cebfc053-38b3-4982-b17e-ac8c64e493c8",
+    "vehicle_id": "V004",
+    "date": "2021-05-07",
+    "reading": 19984.7,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "5a68a45d-2220-46fd-a175-0abec3f2e6ac",
+    "vehicle_id": "V004",
+    "date": "2021-07-03",
+    "reading": 21490.2,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "9114712a-6187-4c67-8a06-c8b4913428f6",
+    "vehicle_id": "V004",
+    "date": "2021-09-04",
+    "reading": 23570.6,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "9f8fac1a-8415-4d20-b656-63a30d9d0ade",
+    "vehicle_id": "V005",
+    "date": "2020-05-28",
+    "reading": 9128.2,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "195719f1-9122-4786-b064-92ddcdf2ded3",
+    "vehicle_id": "V005",
+    "date": "2020-07-05",
+    "reading": 10977.7,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "ea22e0e4-215e-472c-b279-e3c3f24c9e2e",
+    "vehicle_id": "V005",
+    "date": "2020-09-02",
+    "reading": 14044.8,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "9ebe7ba7-9f0f-49c1-9fb6-6a430023b272",
+    "vehicle_id": "V005",
+    "date": "2020-10-09",
+    "reading": 15778.7,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "4bc56e9d-c20a-44f9-99d9-3c96665835ab",
+    "vehicle_id": "V005",
+    "date": "2020-11-22",
+    "reading": 18170.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "f543a15b-1af0-4b01-8017-323847a79347",
+    "vehicle_id": "V005",
+    "date": "2021-01-11",
+    "reading": 20519.8,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "8df61914-693f-45fb-8556-a0da4ea91a81",
+    "vehicle_id": "V005",
+    "date": "2021-02-28",
+    "reading": 23240.3,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "5bc391f5-b281-4868-b5e6-6a4ed8e82685",
+    "vehicle_id": "V005",
+    "date": "2021-04-22",
+    "reading": 25963.1,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "ccb3bd64-5753-4812-a0fe-4205088401cc",
+    "vehicle_id": "V005",
+    "date": "2021-06-19",
+    "reading": 29080.6,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "f0937507-75c8-449a-9009-4c34b542fded",
+    "vehicle_id": "V005",
+    "date": "2021-08-11",
+    "reading": 31823.9,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "f7607a61-3f4f-4403-ae11-c53908c9a638",
+    "vehicle_id": "V005",
+    "date": "2021-09-12",
+    "reading": 33498.3,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "ae16b6c2-b160-4cd7-80d1-6389bb4de7fc",
+    "vehicle_id": "V005",
+    "date": "2021-10-22",
+    "reading": 35719.3,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "17ed1e09-4e07-4222-9ed8-5f4b9ca052d3",
+    "vehicle_id": "V006",
+    "date": "2020-04-15",
+    "reading": 13857.4,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "0a22a8ec-b51e-4b91-847b-901617cdca76",
+    "vehicle_id": "V006",
+    "date": "2020-05-16",
+    "reading": 15800.7,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "a5109d12-918b-4715-be80-28a920a6db50",
+    "vehicle_id": "V006",
+    "date": "2020-06-13",
+    "reading": 17414.2,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "2137edca-7fbe-409a-a29c-51a7c891cf5e",
+    "vehicle_id": "V006",
+    "date": "2020-08-02",
+    "reading": 20358.6,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "08397be3-b879-432d-b1d0-4c0f51900693",
+    "vehicle_id": "V006",
+    "date": "2020-09-17",
+    "reading": 23237.4,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "bb9aac2d-0ee8-4f43-9c3c-63a751c9f466",
+    "vehicle_id": "V006",
+    "date": "2020-10-18",
+    "reading": 24973.0,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "b8c5c63c-d8f9-41d3-b18d-78b4e833e062",
+    "vehicle_id": "V006",
+    "date": "2020-11-27",
+    "reading": 27776.5,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "2b21593f-42ac-4527-93ea-ca2d266aa25c",
+    "vehicle_id": "V006",
+    "date": "2021-01-03",
+    "reading": 30433.5,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "86224d3f-ec42-41b2-8f89-b6801a4e8e1b",
+    "vehicle_id": "V007",
+    "date": "2020-01-06",
+    "reading": 26616.3,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "4e4ad2a7-cd7a-482a-8aab-3b076e977f7a",
+    "vehicle_id": "V007",
+    "date": "2020-02-24",
+    "reading": 28126.6,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "76dc237c-d8b3-4bf3-9360-a5381454cbc7",
+    "vehicle_id": "V007",
+    "date": "2020-04-05",
+    "reading": 29198.4,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "48266a7a-058c-4b8c-9192-0e928ac14dcd",
+    "vehicle_id": "V007",
+    "date": "2020-05-29",
+    "reading": 30608.2,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "f6a67207-119c-43ef-a11a-4391da77cc69",
+    "vehicle_id": "V007",
+    "date": "2020-07-11",
+    "reading": 31893.9,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "0f55a3a3-44bc-4ac7-bd11-153adfc696a7",
+    "vehicle_id": "V007",
+    "date": "2020-09-01",
+    "reading": 33298.6,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "3f7f7d56-bef6-4a7b-acd7-be6a500178e1",
+    "vehicle_id": "V007",
+    "date": "2020-10-31",
+    "reading": 34877.5,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "61c3e227-7c62-4ea3-97e8-6a1e48838f29",
+    "vehicle_id": "V007",
+    "date": "2020-12-26",
+    "reading": 36345.3,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "190fce6f-0b62-40dd-b751-ff12f02a0c7c",
+    "vehicle_id": "V007",
+    "date": "2021-01-29",
+    "reading": 37422.7,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "416a746c-b148-456c-a1e1-c241deb5f380",
+    "vehicle_id": "V007",
+    "date": "2021-03-07",
+    "reading": 38504.6,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "53ae02c3-2192-480f-bf42-6d94728bbcb9",
+    "vehicle_id": "V007",
+    "date": "2021-04-19",
+    "reading": 39700.6,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "09a608e5-9f83-4146-9c76-fda598bd689b",
+    "vehicle_id": "V008",
+    "date": "2020-03-09",
+    "reading": 19130.7,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "5e1e6d7b-7e8e-4b1e-8183-9e6b6e66b689",
+    "vehicle_id": "V008",
+    "date": "2020-04-23",
+    "reading": 21951.8,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "818746e2-b30f-4b4d-b489-e2c74fecf6ba",
+    "vehicle_id": "V008",
+    "date": "2020-06-02",
+    "reading": 24869.2,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "d49cca55-dba8-4f18-965c-e598ddcb75ff",
+    "vehicle_id": "V008",
+    "date": "2020-07-13",
+    "reading": 27501.5,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "e41c9f2a-a7b2-4bc8-8776-705ad16eb831",
+    "vehicle_id": "V008",
+    "date": "2020-09-01",
+    "reading": 30452.2,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "3405a25f-c2f1-4e68-98d8-6b6e6399b3d9",
+    "vehicle_id": "V008",
+    "date": "2020-10-04",
+    "reading": 32786.7,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "e5e44755-1dd1-4f23-a5e1-ef208708a55d",
+    "vehicle_id": "V008",
+    "date": "2020-11-17",
+    "reading": 35470.7,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "71ef0e22-6ed0-43ca-a0ce-9e153cd2f4d3",
+    "vehicle_id": "V008",
+    "date": "2021-01-10",
+    "reading": 38835.4,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "0aff5c94-6b4f-4721-94fb-bb786f9fea02",
+    "vehicle_id": "V008",
+    "date": "2021-02-24",
+    "reading": 41866.7,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "4fd0cf3e-3374-45f2-b89e-9d0fb841bdcc",
+    "vehicle_id": "V009",
+    "date": "2020-01-05",
+    "reading": 28293.9,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "c93420e5-8a45-4be0-a6db-b2d700a2dcf9",
+    "vehicle_id": "V009",
+    "date": "2020-02-05",
+    "reading": 29404.6,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "df3ea489-9cd2-4313-a81e-756626fa53c3",
+    "vehicle_id": "V009",
+    "date": "2020-04-05",
+    "reading": 31811.9,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "4b8d1067-2ae4-4d56-951c-2037956c888c",
+    "vehicle_id": "V009",
+    "date": "2020-05-09",
+    "reading": 32879.4,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "9d95df26-0245-4819-9918-119375b868fc",
+    "vehicle_id": "V009",
+    "date": "2020-06-20",
+    "reading": 34530.2,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "a082d7fb-8ec3-4a30-97c8-4ed76462a86a",
+    "vehicle_id": "V009",
+    "date": "2020-08-02",
+    "reading": 35839.3,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "e567e328-e252-4ffc-80d3-68883a5c268c",
+    "vehicle_id": "V009",
+    "date": "2020-10-04",
+    "reading": 38185.6,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "92537c96-fc34-4f91-8725-3fa1f5f2b296",
+    "vehicle_id": "V009",
+    "date": "2020-11-11",
+    "reading": 39406.9,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "1bc38941-9b91-4a4f-8729-06e81e597563",
+    "vehicle_id": "V009",
+    "date": "2020-12-27",
+    "reading": 41077.9,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "b9b0aaf5-3a5c-427c-9120-9543acf9beb3",
+    "vehicle_id": "V009",
+    "date": "2021-02-03",
+    "reading": 42462.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "a4f5f0fe-977e-4f79-8b4b-8fac44d65c01",
+    "vehicle_id": "V010",
+    "date": "2020-02-14",
+    "reading": 19562.7,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "401da16f-fa2a-414a-a6be-fadfb34502e2",
+    "vehicle_id": "V010",
+    "date": "2020-04-02",
+    "reading": 21218.4,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "3d3276b7-137d-4e9f-a3c8-a4a4275f41dd",
+    "vehicle_id": "V010",
+    "date": "2020-04-29",
+    "reading": 22179.7,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "dbc0b425-1202-4306-8261-5c44a5584bc2",
+    "vehicle_id": "V010",
+    "date": "2020-06-15",
+    "reading": 23860.5,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "bc5e5a47-8be5-4776-a141-5aa656811fdc",
+    "vehicle_id": "V010",
+    "date": "2020-07-23",
+    "reading": 24962.7,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "42129eaf-b6c3-4f8b-a239-798dc1e56f24",
+    "vehicle_id": "V010",
+    "date": "2020-09-01",
+    "reading": 26355.1,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "6148b943-7e88-4184-a803-9eab26d45e8d",
+    "vehicle_id": "V010",
+    "date": "2020-10-02",
+    "reading": 27440.2,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "162d51c2-24b5-4380-9914-c3b257c05b4c",
+    "vehicle_id": "V010",
+    "date": "2020-11-18",
+    "reading": 28842.9,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "7496039b-f382-4858-a500-1be8062ee925",
+    "vehicle_id": "V010",
+    "date": "2021-01-17",
+    "reading": 30700.6,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "de560812-d3b8-41bf-b08c-a634951bfb65",
+    "vehicle_id": "V011",
+    "date": "2020-02-08",
+    "reading": 12629.8,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "67db8515-4582-4757-ba5c-47ad6272d0e9",
+    "vehicle_id": "V011",
+    "date": "2020-03-29",
+    "reading": 15620.3,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "a844b11a-626d-4ea4-b614-7c7fc0e2e2ab",
+    "vehicle_id": "V011",
+    "date": "2020-05-14",
+    "reading": 18183.9,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "65a5681c-e3ec-4230-9f78-e5156389ff64",
+    "vehicle_id": "V011",
+    "date": "2020-06-25",
+    "reading": 20574.8,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "cd14c2bb-b40b-42c8-8212-e68fb3c8713c",
+    "vehicle_id": "V011",
+    "date": "2020-07-24",
+    "reading": 22148.8,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "c25326e3-3975-49cd-bbe3-84daf0654c63",
+    "vehicle_id": "V011",
+    "date": "2020-09-04",
+    "reading": 24742.9,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "66e9893e-da57-4893-ab84-70841bba718c",
+    "vehicle_id": "V011",
+    "date": "2020-10-21",
+    "reading": 27647.5,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "bc05110c-9c12-4b67-bc9c-bf53f2e6c2a0",
+    "vehicle_id": "V011",
+    "date": "2020-12-17",
+    "reading": 30824.5,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "d6700a3d-ea69-474c-94eb-3ce2e58c4390",
+    "vehicle_id": "V012",
+    "date": "2020-05-22",
+    "reading": 5042.3,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "f1cc16a4-9013-4edf-b1de-5e1bf7df95f5",
+    "vehicle_id": "V012",
+    "date": "2020-06-20",
+    "reading": 6399.5,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "4d37f2a5-8a5b-4289-9af2-ec0c7446bbf8",
+    "vehicle_id": "V012",
+    "date": "2020-08-05",
+    "reading": 8653.4,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "20adbc85-c667-4765-9bc3-c59029cfa2d4",
+    "vehicle_id": "V012",
+    "date": "2020-10-08",
+    "reading": 11665.2,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "4eda96c5-5600-4802-99eb-ea9f5018eff7",
+    "vehicle_id": "V012",
+    "date": "2020-11-22",
+    "reading": 13950.2,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "64921300-053d-4a6f-aabc-e4db3ccc8a7f",
+    "vehicle_id": "V012",
+    "date": "2020-12-24",
+    "reading": 15546.4,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "f1215d46-389d-4c87-a831-02df8a738f56",
+    "vehicle_id": "V012",
+    "date": "2021-02-06",
+    "reading": 17607.9,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "0f4d1109-255c-42d6-b90c-d62c9bde5b66",
+    "vehicle_id": "V012",
+    "date": "2021-04-04",
+    "reading": 20194.2,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "36b41ee4-2594-401c-b79e-b09c012ff463",
+    "vehicle_id": "V012",
+    "date": "2021-05-18",
+    "reading": 22270.9,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "1f4825c3-c452-4b8c-a9d9-262a662ee041",
+    "vehicle_id": "V013",
+    "date": "2020-05-16",
+    "reading": 21890.7,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "45666330-1b6b-4a85-9136-87e6e45fe967",
+    "vehicle_id": "V013",
+    "date": "2020-06-28",
+    "reading": 24310.9,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "0b31430e-eaea-45da-83e1-17058e893a80",
+    "vehicle_id": "V013",
+    "date": "2020-08-24",
+    "reading": 27624.0,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "f72ef034-f9ee-4dbf-9878-80d65f2f694e",
+    "vehicle_id": "V013",
+    "date": "2020-10-28",
+    "reading": 31851.8,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "23a6aee0-931d-4bb6-851c-2829a40f3127",
+    "vehicle_id": "V013",
+    "date": "2020-12-31",
+    "reading": 35826.3,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "0286bf2f-a34f-417f-823a-0341cbfc8418",
+    "vehicle_id": "V013",
+    "date": "2021-02-15",
+    "reading": 38456.2,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "88bf83e8-fcb2-4401-9b17-a1851c523ea1",
+    "vehicle_id": "V013",
+    "date": "2021-03-17",
+    "reading": 40341.3,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "d55be4a1-a546-4ed6-9ae2-7c295dd2eb10",
+    "vehicle_id": "V013",
+    "date": "2021-04-26",
+    "reading": 42592.8,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "3dae3b9e-3db1-4509-876e-0b3093f4597b",
+    "vehicle_id": "V013",
+    "date": "2021-06-09",
+    "reading": 45688.5,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "6d9412e8-9174-4452-87a3-c5b62a938769",
+    "vehicle_id": "V014",
+    "date": "2020-05-08",
+    "reading": 16613.7,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "1c6fe281-b2eb-4784-b414-f6ede5e34248",
+    "vehicle_id": "V014",
+    "date": "2020-07-01",
+    "reading": 19749.1,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "bedf0b46-4197-4a54-8416-2f37791894d6",
+    "vehicle_id": "V014",
+    "date": "2020-08-28",
+    "reading": 22763.1,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "cf8ec592-378e-4f21-b749-f45dc17724fc",
+    "vehicle_id": "V014",
+    "date": "2020-10-27",
+    "reading": 26164.2,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "64cbe0d7-d116-4c8d-adcf-74e919d84a96",
+    "vehicle_id": "V014",
+    "date": "2020-12-29",
+    "reading": 29442.2,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "4acfbada-71a1-40e7-a94f-4db9808b715e",
+    "vehicle_id": "V014",
+    "date": "2021-02-12",
+    "reading": 32061.6,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "01dc2f26-3b70-4c89-9d3c-f13d66fc7b9d",
+    "vehicle_id": "V014",
+    "date": "2021-04-06",
+    "reading": 35084.4,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "612f0ce8-1f07-436b-88bb-27f07eab5052",
+    "vehicle_id": "V014",
+    "date": "2021-06-09",
+    "reading": 38449.5,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "197ce082-526b-4fb1-9baa-a78c19f5957d",
+    "vehicle_id": "V015",
+    "date": "2020-03-11",
+    "reading": 10862.3,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "25745dd7-ef02-4e71-8ef9-f32b1670e733",
+    "vehicle_id": "V015",
+    "date": "2020-04-14",
+    "reading": 11917.6,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "a1659758-952e-4e6d-a82f-c913a17babfa",
+    "vehicle_id": "V015",
+    "date": "2020-05-23",
+    "reading": 13200.7,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "6102a368-9609-4810-b2d7-8f949cef312b",
+    "vehicle_id": "V015",
+    "date": "2020-07-11",
+    "reading": 15091.2,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "2c858e92-ee02-46b6-bc5f-d8d79bb21616",
+    "vehicle_id": "V015",
+    "date": "2020-08-14",
+    "reading": 16372.0,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "441fa758-b2b0-46f3-a4b8-94492c460c84",
+    "vehicle_id": "V015",
+    "date": "2020-09-21",
+    "reading": 17618.7,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "1c2bfb0a-010d-4c18-a973-f83f9b6187bf",
+    "vehicle_id": "V015",
+    "date": "2020-10-20",
+    "reading": 18736.6,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "5143c4ed-d911-4b57-8fe6-baeb201d7428",
+    "vehicle_id": "V015",
+    "date": "2020-12-10",
+    "reading": 20604.1,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "4334c935-73f6-46e9-a46c-e70d5c9dd0c8",
+    "vehicle_id": "V015",
+    "date": "2021-01-30",
+    "reading": 22359.5,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "9602723b-65cd-4e34-8e01-870bc6d6e4b6",
+    "vehicle_id": "V015",
+    "date": "2021-03-17",
+    "reading": 24065.6,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "8a72aa52-5f4c-4b5e-9997-cc0d5f21b4a9",
+    "vehicle_id": "V015",
+    "date": "2021-05-15",
+    "reading": 26066.2,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "8586d5a2-f9d4-41af-9ab7-08efbee3d0fb",
+    "vehicle_id": "V015",
+    "date": "2021-07-08",
+    "reading": 27868.4,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "7ce6b796-bf4e-400b-860d-26ea4b77127f",
+    "vehicle_id": "V016",
+    "date": "2020-04-05",
+    "reading": 23104.5,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "9ba266ca-a2be-4a8b-a218-7816bc69f837",
+    "vehicle_id": "V016",
+    "date": "2020-05-25",
+    "reading": 25694.6,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "9c559d8b-55ea-471e-ab92-3812609023c5",
+    "vehicle_id": "V016",
+    "date": "2020-07-26",
+    "reading": 29039.0,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "40c35802-e050-4ba1-8c22-7e1417b6e21f",
+    "vehicle_id": "V016",
+    "date": "2020-09-25",
+    "reading": 32267.9,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "6ec903ff-a2ea-408a-9d40-ac54cad995ae",
+    "vehicle_id": "V016",
+    "date": "2020-10-21",
+    "reading": 33632.7,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "a72ff7f4-d170-410e-8c53-3889a1ad6ef0",
+    "vehicle_id": "V016",
+    "date": "2020-11-20",
+    "reading": 35318.8,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "861f0b22-ec43-477c-b9b0-3162b48d8c1c",
+    "vehicle_id": "V016",
+    "date": "2021-01-11",
+    "reading": 37871.3,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "6d5bc50d-dac1-47c7-a574-604a22b2f030",
+    "vehicle_id": "V016",
+    "date": "2021-02-13",
+    "reading": 39587.7,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "0606d429-7557-4538-be1b-1d186456da95",
+    "vehicle_id": "V016",
+    "date": "2021-04-08",
+    "reading": 42908.2,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "85fe5f20-fbab-444d-81f2-b95894b77458",
+    "vehicle_id": "V016",
+    "date": "2021-05-14",
+    "reading": 45105.3,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "d90ce504-7358-4cf6-a73a-ed0a5a7e56b0",
+    "vehicle_id": "V016",
+    "date": "2021-06-11",
+    "reading": 46549.9,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "b805a836-45a1-464f-a377-38cefe3ccd3c",
+    "vehicle_id": "V016",
+    "date": "2021-07-22",
+    "reading": 48959.5,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "d9b0d35e-11d2-4a1d-916b-1a15d0410825",
+    "vehicle_id": "V017",
+    "date": "2020-04-23",
+    "reading": 28693.9,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "0abc1c0e-7ad3-4f96-9db1-bc528053670c",
+    "vehicle_id": "V017",
+    "date": "2020-05-28",
+    "reading": 31213.3,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "e44cbf9e-476d-49c6-8ae5-4e10b14a82d2",
+    "vehicle_id": "V017",
+    "date": "2020-07-30",
+    "reading": 35385.5,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "d5c22af7-0174-4b83-a39d-c37e79321810",
+    "vehicle_id": "V017",
+    "date": "2020-10-01",
+    "reading": 39143.5,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "eaecbd89-34bc-451f-b4a8-a9bb03e62e93",
+    "vehicle_id": "V017",
+    "date": "2020-11-02",
+    "reading": 41069.4,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "b04e7885-c6b6-4f48-9db6-ce65550058bd",
+    "vehicle_id": "V017",
+    "date": "2020-12-07",
+    "reading": 43712.8,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "b3668299-66c4-4229-9eec-9f3b7b7ae4dc",
+    "vehicle_id": "V017",
+    "date": "2021-01-20",
+    "reading": 46995.6,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "8d2053b1-6ff2-4b31-ac69-80a3482d5395",
+    "vehicle_id": "V017",
+    "date": "2021-02-20",
+    "reading": 49294.0,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "dbc9c00d-6209-4e3c-9c0a-89c1f6611337",
+    "vehicle_id": "V017",
+    "date": "2021-04-23",
+    "reading": 53573.0,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "1d7b2ae8-4621-44b5-8b9b-ad4e0ae6744c",
+    "vehicle_id": "V017",
+    "date": "2021-05-19",
+    "reading": 55120.2,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "bb5c69dc-a79a-4695-b1af-5a4c5515ef93",
+    "vehicle_id": "V018",
+    "date": "2020-03-21",
+    "reading": 15838.1,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "50015cb6-779e-4dbd-a182-75ee2e678d1a",
+    "vehicle_id": "V018",
+    "date": "2020-05-12",
+    "reading": 19595.7,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "6cf641d1-f118-490b-b633-e15372a71d4d",
+    "vehicle_id": "V018",
+    "date": "2020-06-17",
+    "reading": 21792.8,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "e460cb99-3108-49b3-b961-1df649fb5e1d",
+    "vehicle_id": "V018",
+    "date": "2020-08-14",
+    "reading": 25292.7,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "f2b107a9-78b4-443a-945f-25bcccf231ea",
+    "vehicle_id": "V018",
+    "date": "2020-09-25",
+    "reading": 28095.6,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "cfd2ee93-af0d-494d-9ec5-c50d5d66249a",
+    "vehicle_id": "V018",
+    "date": "2020-11-28",
+    "reading": 32073.6,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "7d4c6df7-281f-43bb-b2b2-9c9c38e802c3",
+    "vehicle_id": "V018",
+    "date": "2021-01-26",
+    "reading": 36336.2,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "abf9ecd9-a458-4566-9af6-c41b6033833a",
+    "vehicle_id": "V018",
+    "date": "2021-03-22",
+    "reading": 39917.9,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "1fe689f5-5065-49b1-9e27-1545a1a7504f",
+    "vehicle_id": "V018",
+    "date": "2021-05-15",
+    "reading": 43763.0,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "9a2c8423-e513-4b3f-93c8-1efdcd3bf568",
+    "vehicle_id": "V018",
+    "date": "2021-07-06",
+    "reading": 46937.3,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "2f8e3944-9460-4bca-81c4-5bcc8f2e8ecd",
+    "vehicle_id": "V018",
+    "date": "2021-09-06",
+    "reading": 51234.6,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "c0e1a43a-0916-4a46-9671-e28c1886d50b",
+    "vehicle_id": "V019",
+    "date": "2020-04-16",
+    "reading": 11033.9,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "6a18dd16-fbcd-499d-98e6-68de12a27d1f",
+    "vehicle_id": "V019",
+    "date": "2020-06-10",
+    "reading": 14828.8,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "d89ce2df-4f3d-483e-9e10-635854adb139",
+    "vehicle_id": "V019",
+    "date": "2020-08-05",
+    "reading": 18546.6,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "1e952ee7-6d3f-4ebe-b89c-f250b5e6ce4e",
+    "vehicle_id": "V019",
+    "date": "2020-09-27",
+    "reading": 21963.1,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "79df2460-ee21-47e1-bf1b-6c2bdbbdd24b",
+    "vehicle_id": "V019",
+    "date": "2020-10-23",
+    "reading": 23607.3,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "7478593c-0b82-44d7-a4b4-d0b366ff9fe4",
+    "vehicle_id": "V019",
+    "date": "2020-11-22",
+    "reading": 25479.9,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "08080956-e007-4a88-a9a9-3a18409c2340",
+    "vehicle_id": "V019",
+    "date": "2021-01-04",
+    "reading": 28238.4,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "a18853cc-6656-4e28-94ed-40dd709f7b04",
+    "vehicle_id": "V019",
+    "date": "2021-02-12",
+    "reading": 31245.0,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "e05b1ed9-9f43-414a-a61e-1e074afe2160",
+    "vehicle_id": "V019",
+    "date": "2021-04-03",
+    "reading": 34326.2,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "67f79505-f1e2-450e-a8ac-8837c4d88e5f",
+    "vehicle_id": "V019",
+    "date": "2021-05-13",
+    "reading": 36860.4,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "3dd223ef-bc09-4ef6-a219-749009a4967d",
+    "vehicle_id": "V019",
+    "date": "2021-06-26",
+    "reading": 40275.6,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "e40a0ee7-0285-4f8f-a43c-48d8c46133e3",
+    "vehicle_id": "V019",
+    "date": "2021-08-27",
+    "reading": 44608.2,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "47b41d1f-79a3-419e-b78c-2e65f8446c2b",
+    "vehicle_id": "V020",
+    "date": "2020-06-18",
+    "reading": 12556.7,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "8241ac00-c46d-46a3-a46f-4390de8f5d1c",
+    "vehicle_id": "V020",
+    "date": "2020-07-16",
+    "reading": 13769.5,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "e90a93d6-6066-4c2e-9e20-efadc6a23c5c",
+    "vehicle_id": "V020",
+    "date": "2020-09-14",
+    "reading": 16267.1,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "844d237a-21cc-4c04-bdff-f1a9bc59e42a",
+    "vehicle_id": "V020",
+    "date": "2020-10-27",
+    "reading": 18007.3,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "7291f1c2-e2ec-4857-bd36-f6562ef40e3f",
+    "vehicle_id": "V020",
+    "date": "2020-11-29",
+    "reading": 19282.9,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "74bfb3fc-8500-4382-a2c8-14677af4f89a",
+    "vehicle_id": "V020",
+    "date": "2021-02-02",
+    "reading": 22039.7,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "ec538893-8232-4b4f-8843-7490ba53a1f2",
+    "vehicle_id": "V020",
+    "date": "2021-03-30",
+    "reading": 24544.4,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "6173dce4-0150-4162-a2dd-cc78bbb84af5",
+    "vehicle_id": "V020",
+    "date": "2021-04-30",
+    "reading": 25758.0,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "a2312fc2-4874-4866-81ec-776aeadfbe88",
+    "vehicle_id": "V020",
+    "date": "2021-05-25",
+    "reading": 26998.1,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "81759d61-e040-4169-8200-fab870d7c70f",
+    "vehicle_id": "V021",
+    "date": "2020-01-15",
+    "reading": 103845.1,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "56464ad6-d4b8-4054-9113-29780714aecb",
+    "vehicle_id": "V021",
+    "date": "2020-03-13",
+    "reading": 118508.1,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "f38259e8-7224-49a5-b61b-e9f7ddfda206",
+    "vehicle_id": "V021",
+    "date": "2020-05-01",
+    "reading": 130231.5,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "30941025-2462-4aae-bc60-c19f38099410",
+    "vehicle_id": "V021",
+    "date": "2020-06-23",
+    "reading": 144365.8,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "c9a3d8fb-61a0-4770-b3c9-4909ea7f1f9c",
+    "vehicle_id": "V021",
+    "date": "2020-08-15",
+    "reading": 158767.8,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "22a7324c-58dc-4dea-ae32-2fafbff2a291",
+    "vehicle_id": "V021",
+    "date": "2020-09-28",
+    "reading": 169861.1,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "091cbc79-2b5d-4d2f-89c4-f56b4f56a726",
+    "vehicle_id": "V021",
+    "date": "2020-11-29",
+    "reading": 187897.4,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "e50dfdb4-36c3-4dff-9d61-60a5b639caa8",
+    "vehicle_id": "V021",
+    "date": "2021-01-20",
+    "reading": 200322.0,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "7a7c272c-83e2-48ab-b1af-e99acfb3d25c",
+    "vehicle_id": "V021",
+    "date": "2021-03-05",
+    "reading": 213921.6,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "defb2e44-f1c1-4c82-a492-1e5b51c9e823",
+    "vehicle_id": "V021",
+    "date": "2021-05-05",
+    "reading": 231457.3,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "9d87b778-66c4-4e62-ac43-3d3ce8d311ca",
+    "vehicle_id": "V021",
+    "date": "2021-07-08",
+    "reading": 248612.6,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "29d677d5-3091-40fd-abee-b4001c0b7efa",
+    "vehicle_id": "V021",
+    "date": "2021-08-05",
+    "reading": 255656.6,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "3eee0660-587f-4268-b08e-1a86fcf67659",
+    "vehicle_id": "V021",
+    "date": "2021-10-08",
+    "reading": 275356.3,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "2baecab8-7aa1-4c02-b941-25764ce4d7eb",
+    "vehicle_id": "V021",
+    "date": "2021-11-08",
+    "reading": 282763.8,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "efec32b0-8bd1-46a3-99c2-facef043c0cc",
+    "vehicle_id": "V021",
+    "date": "2021-12-16",
+    "reading": 294098.6,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "7f36b494-9ce9-49ff-b10d-bf68ff317e5f",
+    "vehicle_id": "V021",
+    "date": "2022-02-19",
+    "reading": 313253.4,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "db9c0321-e3d7-4069-bc6e-b7358114e0f7",
+    "vehicle_id": "V021",
+    "date": "2022-03-29",
+    "reading": 324990.1,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "cb9fa63c-dbac-4205-a1dd-e06dabf4bdfc",
+    "vehicle_id": "V021",
+    "date": "2022-05-09",
+    "reading": 334965.7,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "13859034-df6b-401c-a471-75f1f1672548",
+    "vehicle_id": "V022",
+    "date": "2020-01-15",
+    "reading": 83217.7,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "c38425ef-8986-49b4-8d7f-4feb054cc355",
+    "vehicle_id": "V022",
+    "date": "2020-03-07",
+    "reading": 95454.0,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "e211ad0c-2271-4705-aeb3-39bb70feb518",
+    "vehicle_id": "V022",
+    "date": "2020-04-21",
+    "reading": 105041.8,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "92ef9782-4ef9-4e11-baf8-055ff13acb1c",
+    "vehicle_id": "V022",
+    "date": "2020-06-23",
+    "reading": 119758.6,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "c7dcb916-f996-4b90-a378-12f6c9aada86",
+    "vehicle_id": "V022",
+    "date": "2020-08-03",
+    "reading": 127771.8,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "dec0b5b1-aefa-4dc7-89be-548c6b1417f4",
+    "vehicle_id": "V022",
+    "date": "2020-08-29",
+    "reading": 132810.3,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "35ca3e96-054e-4fbd-82c1-38c6f7186872",
+    "vehicle_id": "V022",
+    "date": "2020-09-28",
+    "reading": 139613.1,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "c6a3087e-9e48-46e1-9349-d1a78a2aaafc",
+    "vehicle_id": "V022",
+    "date": "2020-11-06",
+    "reading": 147388.0,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "738d9d14-ba5a-4fe1-8575-86ff6cf1cd87",
+    "vehicle_id": "V022",
+    "date": "2021-01-06",
+    "reading": 159086.1,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "40fc0833-454a-41ae-8df3-dcbfbb727eaf",
+    "vehicle_id": "V022",
+    "date": "2021-03-09",
+    "reading": 172977.0,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "a794d0a0-3a77-440c-b7c2-9eba421f015c",
+    "vehicle_id": "V022",
+    "date": "2021-04-04",
+    "reading": 177561.3,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "035de626-1dd2-4392-b741-b3f45de93a61",
+    "vehicle_id": "V022",
+    "date": "2021-05-16",
+    "reading": 185683.7,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "8299379b-0959-4b5f-a57d-23adc3288081",
+    "vehicle_id": "V022",
+    "date": "2021-07-16",
+    "reading": 196736.1,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "43c697cd-eafe-4f4a-bbce-1d83191fece2",
+    "vehicle_id": "V022",
+    "date": "2021-08-12",
+    "reading": 202870.5,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "36842428-c265-4a9e-a8f6-9e8edb16f7c7",
+    "vehicle_id": "V022",
+    "date": "2021-09-17",
+    "reading": 210591.4,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "ac2382a5-b6ed-4d36-b358-8226c79907cc",
+    "vehicle_id": "V022",
+    "date": "2021-11-11",
+    "reading": 221726.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "697dee2b-2650-429e-93cb-074cb3a00f5a",
+    "vehicle_id": "V022",
+    "date": "2022-01-08",
+    "reading": 232490.2,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "83f7562f-3516-4710-be59-d306068f2375",
+    "vehicle_id": "V022",
+    "date": "2022-03-02",
+    "reading": 243743.1,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "6bc66194-5f0e-4f05-8786-9954a40a6f0d",
+    "vehicle_id": "V023",
+    "date": "2020-01-15",
+    "reading": 101968.8,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "fa2003ad-76b2-486b-9ef9-b09831d48904",
+    "vehicle_id": "V023",
+    "date": "2020-03-08",
+    "reading": 118460.7,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "c19e1d84-6b05-4375-a9b0-554e6d8af5e6",
+    "vehicle_id": "V023",
+    "date": "2020-05-03",
+    "reading": 135941.1,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "bcc946d5-3680-4a35-8047-40cf18e360d0",
+    "vehicle_id": "V023",
+    "date": "2020-06-04",
+    "reading": 145650.8,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "7cde5d89-0383-4bdf-b426-ce797b96e381",
+    "vehicle_id": "V023",
+    "date": "2020-06-30",
+    "reading": 154911.3,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "a39f1ddc-1763-40cd-a701-df6673e30267",
+    "vehicle_id": "V023",
+    "date": "2020-09-03",
+    "reading": 174884.8,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "58f7ed18-07ad-4632-a407-a939f58ada0b",
+    "vehicle_id": "V023",
+    "date": "2020-11-05",
+    "reading": 193813.1,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "b8f3201d-6ce8-4237-b35e-4e0e59e02c01",
+    "vehicle_id": "V023",
+    "date": "2020-12-15",
+    "reading": 206296.7,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "121e144c-9e7f-4e93-9dfd-aa141030a579",
+    "vehicle_id": "V023",
+    "date": "2021-01-19",
+    "reading": 218382.9,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "1dd8a475-493b-4dba-aa15-194b05b8d899",
+    "vehicle_id": "V023",
+    "date": "2021-03-04",
+    "reading": 233201.5,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "0d3e7f8c-ffd5-47b7-b37c-37beae0b7fa8",
+    "vehicle_id": "V023",
+    "date": "2021-05-03",
+    "reading": 250983.4,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "a71ace7a-ae81-478d-bf24-3c232bdb896f",
+    "vehicle_id": "V023",
+    "date": "2021-05-28",
+    "reading": 258222.8,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "7e6791d3-fd95-42e9-89b4-5ca77860875a",
+    "vehicle_id": "V023",
+    "date": "2021-07-27",
+    "reading": 275685.2,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "ecab1877-b0da-43b1-93f1-7adafdfece34",
+    "vehicle_id": "V023",
+    "date": "2021-09-16",
+    "reading": 293170.0,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "97cf47ba-727e-408a-b776-25f4dfe85c6e",
+    "vehicle_id": "V023",
+    "date": "2021-10-16",
+    "reading": 303907.5,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "2e1cf5d9-0ac4-40e7-bf3d-10352ca65813",
+    "vehicle_id": "V023",
+    "date": "2021-11-24",
+    "reading": 317379.4,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "a72901d9-e696-4397-8549-25895d78e294",
+    "vehicle_id": "V023",
+    "date": "2021-12-26",
+    "reading": 327457.0,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "21d1304b-506b-493b-b1d9-402236809de0",
+    "vehicle_id": "V023",
+    "date": "2022-02-18",
+    "reading": 343423.2,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "b790e2f9-2259-4ee3-8c86-5ecfce20048c",
+    "vehicle_id": "V024",
+    "date": "2020-01-15",
+    "reading": 119231.0,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "b14e4acc-7da5-42bb-9a67-f6595420040b",
+    "vehicle_id": "V024",
+    "date": "2020-03-04",
+    "reading": 131814.8,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "fe65f7d0-2f97-4a05-84f9-a784d6bd21fd",
+    "vehicle_id": "V024",
+    "date": "2020-04-12",
+    "reading": 141327.5,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "47f3c519-a518-4846-8987-6faa41d068d9",
+    "vehicle_id": "V024",
+    "date": "2020-06-02",
+    "reading": 154286.6,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "bfa10f41-2010-4578-b5ca-fab70d4bc5de",
+    "vehicle_id": "V024",
+    "date": "2020-06-29",
+    "reading": 159672.9,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "50b1319a-e1b7-479b-aa38-1a434711f8ab",
+    "vehicle_id": "V024",
+    "date": "2020-08-13",
+    "reading": 169464.1,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "c07140ac-fad7-42fe-bba6-9b98acff836a",
+    "vehicle_id": "V024",
+    "date": "2020-10-07",
+    "reading": 182605.5,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "818428b1-8432-438d-bf3e-eb24552a7f76",
+    "vehicle_id": "V024",
+    "date": "2020-11-25",
+    "reading": 194994.0,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "b74adc0f-506f-44cb-9532-15da8ac4c523",
+    "vehicle_id": "V024",
+    "date": "2021-01-13",
+    "reading": 205794.9,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "967e5b40-4f27-47e3-a5ea-4b66363d61c7",
+    "vehicle_id": "V024",
+    "date": "2021-02-16",
+    "reading": 213864.9,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "83dff7fe-6b91-4ebd-8b12-03492862a586",
+    "vehicle_id": "V024",
+    "date": "2021-04-13",
+    "reading": 228100.2,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "b1f9bd2d-dc66-4888-bed8-2c5c3542c803",
+    "vehicle_id": "V024",
+    "date": "2021-05-10",
+    "reading": 234491.5,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "e7574e68-bc11-4f30-8297-432797fc59f2",
+    "vehicle_id": "V024",
+    "date": "2021-06-12",
+    "reading": 242334.1,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "5269934e-a0df-4dec-8a87-bd340293d50f",
+    "vehicle_id": "V024",
+    "date": "2021-08-08",
+    "reading": 257312.4,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "cada6af3-54fa-4525-ac6b-36463ba80ee9",
+    "vehicle_id": "V024",
+    "date": "2021-10-09",
+    "reading": 271208.3,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "cd718df7-f66f-4e4c-ae7d-ec37b24e4f4b",
+    "vehicle_id": "V024",
+    "date": "2021-11-24",
+    "reading": 282548.1,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "d3fa2e1e-431e-40e7-9b03-d098fb190109",
+    "vehicle_id": "V024",
+    "date": "2021-12-25",
+    "reading": 289516.7,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "a565b167-e359-423f-8c4e-fa39ac64721c",
+    "vehicle_id": "V024",
+    "date": "2022-02-16",
+    "reading": 303102.2,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "aa0943fc-4f97-4ad1-a3c6-97b040201f75",
+    "vehicle_id": "V025",
+    "date": "2020-01-15",
+    "reading": 94993.6,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "d39525a4-1dcc-4798-b1fe-523f62b1fb7d",
+    "vehicle_id": "V025",
+    "date": "2020-03-13",
+    "reading": 106681.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "17230963-3969-461a-8905-4e837c48fd9b",
+    "vehicle_id": "V025",
+    "date": "2020-05-03",
+    "reading": 119099.1,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "208a9b72-901c-4a57-8c6f-906dcd62bd28",
+    "vehicle_id": "V025",
+    "date": "2020-07-03",
+    "reading": 133961.4,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "a7fffb7f-c2cc-4865-9086-4f5beff730be",
+    "vehicle_id": "V025",
+    "date": "2020-08-08",
+    "reading": 140987.0,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "6cd260ce-e6e7-44ff-b593-3c3294628400",
+    "vehicle_id": "V025",
+    "date": "2020-09-12",
+    "reading": 149615.0,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "4fda73ff-698a-4576-964c-c5aa1db9b586",
+    "vehicle_id": "V025",
+    "date": "2020-10-18",
+    "reading": 156972.2,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "95856c31-24ab-4a22-8e5b-75ce29c82c66",
+    "vehicle_id": "V025",
+    "date": "2020-11-17",
+    "reading": 163868.7,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "58d5ec9f-66ff-44d3-b965-f5c323213996",
+    "vehicle_id": "V025",
+    "date": "2021-01-20",
+    "reading": 179228.4,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "98955e8f-57ae-4eea-b776-e9ffbb6457ca",
+    "vehicle_id": "V025",
+    "date": "2021-03-10",
+    "reading": 191480.8,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "0a7a8ff1-e859-4bda-8bd0-e4f88a3e0299",
+    "vehicle_id": "V025",
+    "date": "2021-05-13",
+    "reading": 203756.4,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "dd492340-a550-4c81-8b2e-9cfd76b180c1",
+    "vehicle_id": "V025",
+    "date": "2021-06-22",
+    "reading": 212642.8,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "d0ff0ce0-d15c-475c-a910-98119b5cdeb4",
+    "vehicle_id": "V025",
+    "date": "2021-08-17",
+    "reading": 224075.3,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "012def75-96f1-4afb-9d2a-83eef40086da",
+    "vehicle_id": "V025",
+    "date": "2021-10-18",
+    "reading": 235624.6,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "2ca0f5e3-daaa-4c54-97a4-d4119aecaab3",
+    "vehicle_id": "V025",
+    "date": "2021-11-21",
+    "reading": 242518.3,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "660702ad-3414-40fd-987b-a19154466b14",
+    "vehicle_id": "V025",
+    "date": "2021-12-30",
+    "reading": 251928.4,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "ffe5b75f-ad34-4593-98ca-029b7cb9ef4c",
+    "vehicle_id": "V025",
+    "date": "2022-02-22",
+    "reading": 265118.3,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "cb145062-7c13-4a92-991f-8e86a892426a",
+    "vehicle_id": "V025",
+    "date": "2022-04-28",
+    "reading": 280665.2,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "a88cc18d-00b7-4ba4-854d-5baa9431bb11",
+    "vehicle_id": "V026",
+    "date": "2021-03-01",
+    "reading": 50000.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "a5791d73-90fb-4b45-9f19-912f7906f39d",
+    "vehicle_id": "V026",
+    "date": "2021-05-04",
+    "reading": 53318.2,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "01bd26c9-b2b8-40ee-8ce0-0cbe269f9ace",
+    "vehicle_id": "V026",
+    "date": "2021-06-14",
+    "reading": 55257.6,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "fea73d4d-0538-4a9c-9341-e88b1ad1be93",
+    "vehicle_id": "V026",
+    "date": "2021-07-17",
+    "reading": 57199.1,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "7bb958b8-8667-43ae-9af3-b03b209cfa76",
+    "vehicle_id": "V026",
+    "date": "2021-09-20",
+    "reading": 61213.4,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "7724349d-ed29-4657-9447-cd6ac4e8c8dc",
+    "vehicle_id": "V026",
+    "date": "2021-11-19",
+    "reading": 38738.6,
+    "unit": "km",
+    "source": "resale",
+    "notes": "Vehicle purchased at auction"
+  },
+  {
+    "id": "52c12966-3dc2-40ef-841f-e41c9d366af9",
+    "vehicle_id": "V026",
+    "date": "2021-12-19",
+    "reading": 38738.6,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "d0cb4e67-b985-4324-8c3c-d24ab86d144c",
+    "vehicle_id": "V026",
+    "date": "2022-01-24",
+    "reading": 40736.9,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "7b3d0f2c-f11f-4928-8fab-64a50ef5cef2",
+    "vehicle_id": "V026",
+    "date": "2022-03-02",
+    "reading": 42973.7,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "4e06b09b-b2d3-43f4-8c2c-5af5be7cedc8",
+    "vehicle_id": "V026",
+    "date": "2022-04-04",
+    "reading": 45014.1,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "4abcdfc8-5167-418f-8300-8b7d9efd3170",
+    "vehicle_id": "V027",
+    "date": "2021-03-01",
+    "reading": 50000.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "b7e4e779-750b-4c03-a9a9-298af023731d",
+    "vehicle_id": "V027",
+    "date": "2021-04-04",
+    "reading": 52033.1,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "a3cc297f-3922-4c3f-8ee1-de74cb96f2cf",
+    "vehicle_id": "V027",
+    "date": "2021-05-13",
+    "reading": 54026.5,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "94520261-f69d-4dd7-9a07-2c8ebbd9d6f1",
+    "vehicle_id": "V027",
+    "date": "2021-07-02",
+    "reading": 56739.2,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "fa26974d-e929-4381-9dc8-149bdf43e7d1",
+    "vehicle_id": "V027",
+    "date": "2021-08-31",
+    "reading": 60122.9,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "c27a4c36-5c3c-48ee-ae9e-e0f3c9c7100c",
+    "vehicle_id": "V027",
+    "date": "2021-10-30",
+    "reading": 44039.4,
+    "unit": "km",
+    "source": "resale",
+    "notes": "Vehicle purchased at auction"
+  },
+  {
+    "id": "32805067-8c0d-4200-a59a-1dcd2288f8cf",
+    "vehicle_id": "V027",
+    "date": "2021-11-29",
+    "reading": 44039.4,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "ac1bb55c-f793-4649-94e8-d5674133eb79",
+    "vehicle_id": "V027",
+    "date": "2022-01-07",
+    "reading": 46073.8,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "a5dcae94-f8a3-4287-a15f-8294ec95d626",
+    "vehicle_id": "V027",
+    "date": "2022-03-03",
+    "reading": 48845.9,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "d68ba15b-dc10-48e4-8b81-961b1e61245f",
+    "vehicle_id": "V027",
+    "date": "2022-03-29",
+    "reading": 50334.0,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "9a703804-fef1-4e55-8951-b62375b99be8",
+    "vehicle_id": "V028",
+    "date": "2021-03-01",
+    "reading": 50000.0,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "4de2d255-3fdf-4595-8544-c2fa0e33495e",
+    "vehicle_id": "V028",
+    "date": "2021-03-28",
+    "reading": 51657.5,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "3afc308a-82ff-4e9b-a076-bd4a7bb458a8",
+    "vehicle_id": "V028",
+    "date": "2021-05-11",
+    "reading": 53996.7,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "a07f2858-e90c-4a0f-a819-884547bd4b62",
+    "vehicle_id": "V028",
+    "date": "2021-07-06",
+    "reading": 57234.2,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "15903fe2-f9d4-45b1-b971-7d984f4fb85e",
+    "vehicle_id": "V028",
+    "date": "2021-08-07",
+    "reading": 58951.5,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "5cb0b518-4a59-468f-a040-62eb3c3e4469",
+    "vehicle_id": "V028",
+    "date": "2021-10-06",
+    "reading": 35097.4,
+    "unit": "km",
+    "source": "resale",
+    "notes": "Vehicle purchased at auction"
+  },
+  {
+    "id": "ddbe2cf5-aa4b-431e-a483-993917b26639",
+    "vehicle_id": "V028",
+    "date": "2021-11-05",
+    "reading": 35097.4,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "ec19c242-a116-44ea-b0b9-cab1ac43e71a",
+    "vehicle_id": "V028",
+    "date": "2021-12-06",
+    "reading": 36563.3,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "2772ff19-8038-4288-988b-89fc8035e6dc",
+    "vehicle_id": "V028",
+    "date": "2022-01-31",
+    "reading": 39382.1,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "9c7d9045-3637-467f-984c-243ec41b2b3a",
+    "vehicle_id": "V028",
+    "date": "2022-04-05",
+    "reading": 43377.9,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "76cbc7e3-79b5-4251-9f28-d017378cfa00",
+    "vehicle_id": "V029",
+    "date": "2021-03-01",
+    "reading": 50000.0,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "100acd28-c765-40b3-a1a9-e31b648c3e5a",
+    "vehicle_id": "V029",
+    "date": "2021-03-29",
+    "reading": 51351.4,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "217510e0-ca7a-4a03-8121-3f2bbf881dc0",
+    "vehicle_id": "V029",
+    "date": "2021-05-18",
+    "reading": 54218.3,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "e0c47c05-b848-46aa-8d86-bcbfb6989d3d",
+    "vehicle_id": "V029",
+    "date": "2021-06-29",
+    "reading": 56854.7,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "e6eb7566-f9fe-4a4a-8d03-e63bf7679aab",
+    "vehicle_id": "V029",
+    "date": "2021-08-05",
+    "reading": 59064.8,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "c6f6d127-2da4-46fa-b7b4-d7216070de4e",
+    "vehicle_id": "V029",
+    "date": "2021-10-04",
+    "reading": 34176.6,
+    "unit": "km",
+    "source": "resale",
+    "notes": "Vehicle purchased at auction"
+  },
+  {
+    "id": "d4762b1c-5dff-433e-bf03-c22143dd92ad",
+    "vehicle_id": "V029",
+    "date": "2021-11-03",
+    "reading": 34176.6,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "01ae548f-9a77-4590-93d6-12645b334413",
+    "vehicle_id": "V029",
+    "date": "2022-01-03",
+    "reading": 37618.5,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "2738ad04-cb0a-4514-9384-f358921269bc",
+    "vehicle_id": "V029",
+    "date": "2022-02-10",
+    "reading": 39601.0,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "778d9698-1589-462b-8142-74f759006238",
+    "vehicle_id": "V029",
+    "date": "2022-03-11",
+    "reading": 41334.2,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "24a0e1e2-6e06-4fd5-b58a-faf7e8adf67c",
+    "vehicle_id": "V030",
+    "date": "2021-03-01",
+    "reading": 50000.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "e7325ea1-b37d-4147-9473-8ce4f63896e9",
+    "vehicle_id": "V030",
+    "date": "2021-04-11",
+    "reading": 52159.1,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "72cc1cdc-57d8-40da-b424-6a1fcb274a05",
+    "vehicle_id": "V030",
+    "date": "2021-05-17",
+    "reading": 54191.9,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "440a433c-3a25-446e-aff8-4b3f388b4da3",
+    "vehicle_id": "V030",
+    "date": "2021-06-18",
+    "reading": 55779.9,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "35104fa7-93c6-411f-98d1-ce585f05a25d",
+    "vehicle_id": "V030",
+    "date": "2021-07-14",
+    "reading": 57049.8,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "875b287e-2fcf-4906-bbf3-abd807eb1d77",
+    "vehicle_id": "V030",
+    "date": "2021-09-12",
+    "reading": 36788.9,
+    "unit": "km",
+    "source": "resale",
+    "notes": "Vehicle purchased at auction"
+  },
+  {
+    "id": "f1fec41b-6495-457d-a2fe-df404ab0d725",
+    "vehicle_id": "V030",
+    "date": "2021-10-12",
+    "reading": 36788.9,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "ccb2c19a-1dcd-4db4-90ae-3b3fc8b43722",
+    "vehicle_id": "V030",
+    "date": "2021-11-10",
+    "reading": 38428.8,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "435edf7e-7d1f-415a-b314-b62bc77198fc",
+    "vehicle_id": "V030",
+    "date": "2022-01-04",
+    "reading": 41457.2,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "3d61d0e6-a7e7-4e57-b888-95783dd696ea",
+    "vehicle_id": "V030",
+    "date": "2022-02-26",
+    "reading": 43972.9,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "f101bdce-ba1f-49d0-a518-dca7bffa014f",
+    "vehicle_id": "V031",
+    "date": "2021-05-01",
+    "reading": 62000.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "b74ee5bd-d55f-4c25-bcb6-580fb4e83e6a",
+    "vehicle_id": "V031",
+    "date": "2021-06-25",
+    "reading": 64463.5,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "2b5b0eb5-0c47-44ee-9971-8d7744c8721d",
+    "vehicle_id": "V031",
+    "date": "2021-08-14",
+    "reading": 66528.5,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "798944f3-c38e-4697-a5ce-ecb0b84066f0",
+    "vehicle_id": "V031",
+    "date": "2021-10-05",
+    "reading": 68375.2,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "60c39bab-b3aa-439f-b4ab-b69177bd99e5",
+    "vehicle_id": "V031",
+    "date": "2021-11-05",
+    "reading": 69664.7,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "e213816b-6762-407a-9a7c-e2e54e73aeae",
+    "vehicle_id": "V031",
+    "date": "2021-12-31",
+    "reading": 72047.3,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "fb894004-cfb7-478c-9220-756bcafe52b5",
+    "vehicle_id": "V031",
+    "date": "2022-01-14",
+    "reading": 72017.3,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "cba02b0e-25e7-4c12-8b76-b8ee108a59f2",
+    "vehicle_id": "V031",
+    "date": "2022-01-24",
+    "reading": 72017.3,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "1c6c8c44-0ba9-4c32-8765-703c4c9a4c6c",
+    "vehicle_id": "V031",
+    "date": "2022-03-28",
+    "reading": 74617.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "0c7b5220-8e16-4992-bed8-387991363ee8",
+    "vehicle_id": "V031",
+    "date": "2022-05-25",
+    "reading": 77141.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "6d09f917-e331-42c4-ba50-7f68f09f6d35",
+    "vehicle_id": "V031",
+    "date": "2022-07-07",
+    "reading": 79043.0,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "2a782d02-353b-4f3a-96f4-5d744a7b784a",
+    "vehicle_id": "V032",
+    "date": "2021-05-01",
+    "reading": 62000.0,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "b29c55b4-5e67-45d0-bc6e-42e963e7b0d8",
+    "vehicle_id": "V032",
+    "date": "2021-06-16",
+    "reading": 63736.5,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "3fa75900-38ae-4d66-8640-b83e8433ee03",
+    "vehicle_id": "V032",
+    "date": "2021-08-09",
+    "reading": 65815.1,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "63d2d0c0-9981-451b-acfc-6e1291939192",
+    "vehicle_id": "V032",
+    "date": "2021-09-28",
+    "reading": 67927.2,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "d469ffe7-0756-4f3c-98f8-67c9843cc1ee",
+    "vehicle_id": "V032",
+    "date": "2021-11-18",
+    "reading": 69702.2,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "1df7acc2-9ad4-4741-b338-6c1f35216403",
+    "vehicle_id": "V032",
+    "date": "2021-12-19",
+    "reading": 70790.9,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "2a3a838f-216d-49e9-b9fb-f0eb99bf47be",
+    "vehicle_id": "V032",
+    "date": "2022-01-02",
+    "reading": 70772.9,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "a5d00969-89ac-4431-a767-ee9ea193aceb",
+    "vehicle_id": "V032",
+    "date": "2022-01-12",
+    "reading": 70772.9,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "10db07bf-f0a3-471d-bf0a-4dd7d9826d87",
+    "vehicle_id": "V032",
+    "date": "2022-03-01",
+    "reading": 72955.9,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "50b06014-8ec0-448c-bf28-ada43e5b09a7",
+    "vehicle_id": "V032",
+    "date": "2022-04-03",
+    "reading": 74208.5,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "cd58972f-03b9-4da7-8b9a-029b8e6731d1",
+    "vehicle_id": "V032",
+    "date": "2022-06-02",
+    "reading": 76544.2,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "88dc3c8d-e54e-4b12-84b8-8c15b542d84d",
+    "vehicle_id": "V033",
+    "date": "2021-05-01",
+    "reading": 62000.0,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "2bb89a3f-18ce-431d-b0a7-255dae4b9003",
+    "vehicle_id": "V033",
+    "date": "2021-06-01",
+    "reading": 63369.2,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "07450efc-73e2-4eab-8e99-05f6418e5c5f",
+    "vehicle_id": "V033",
+    "date": "2021-08-01",
+    "reading": 66062.0,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "714a3c8c-63d7-498f-8267-74201947936b",
+    "vehicle_id": "V033",
+    "date": "2021-09-27",
+    "reading": 68078.6,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "6e9d0df2-22e3-4d33-8d27-58340d9f5bb2",
+    "vehicle_id": "V033",
+    "date": "2021-11-04",
+    "reading": 69632.4,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "1c5a4ca5-734f-442c-bdc9-96a4e4e95ef9",
+    "vehicle_id": "V033",
+    "date": "2021-12-08",
+    "reading": 71133.2,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "a26b6e25-fc72-41d7-9225-a712ea263cea",
+    "vehicle_id": "V033",
+    "date": "2021-12-22",
+    "reading": 71088.2,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "d45dfc46-cc58-4186-a255-fa41fc624644",
+    "vehicle_id": "V033",
+    "date": "2022-01-01",
+    "reading": 71088.2,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "b5f6e356-c9b0-42e9-9777-313cb9762ce4",
+    "vehicle_id": "V033",
+    "date": "2022-03-06",
+    "reading": 73286.4,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "cf7c5245-4fcd-4d33-a242-5d27b0cb2654",
+    "vehicle_id": "V033",
+    "date": "2022-05-05",
+    "reading": 75832.4,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "16231299-20b1-4cc8-ab01-1c4255e8f263",
+    "vehicle_id": "V033",
+    "date": "2022-05-31",
+    "reading": 77003.9,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "8611c22e-bee6-40a6-9e0d-9ce519f186e2",
+    "vehicle_id": "V034",
+    "date": "2021-01-01",
+    "reading": 40000.0,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "f0856417-7923-4c3a-a0c0-4b8720f929d7",
+    "vehicle_id": "V034",
+    "date": "2021-01-30",
+    "reading": 41326.1,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "8e57ce4b-a8ce-4eb3-8ad5-73c8abe2be88",
+    "vehicle_id": "V034",
+    "date": "2021-03-05",
+    "reading": 43002.4,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "84c3aff6-fd10-4d6b-a253-b9752247afc3",
+    "vehicle_id": "V034",
+    "date": "2021-05-09",
+    "reading": 46125.7,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "e86a2364-13e6-471b-9750-65a65533667e",
+    "vehicle_id": "V034",
+    "date": "2021-06-04",
+    "reading": 47533.7,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "ef831e66-ee46-4b51-a785-a07b32418835",
+    "vehicle_id": "V034",
+    "date": "2021-07-04",
+    "reading": 50000.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "ce2dec74-3b9e-447a-a9cd-9b362590c3b3",
+    "vehicle_id": "V034",
+    "date": "2021-07-04",
+    "reading": 75000.0,
+    "unit": "km",
+    "source": "resale",
+    "notes": "Vehicle re-registered"
+  },
+  {
+    "id": "6b145928-2113-4bff-b412-5a52842e109b",
+    "vehicle_id": "V034",
+    "date": "2021-07-05",
+    "reading": 75000.0,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "64fcce48-f32a-4f20-91a3-844bd05bda33",
+    "vehicle_id": "V034",
+    "date": "2021-09-06",
+    "reading": 78390.4,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "d757bce9-dc40-4dda-bb0c-ec3691b1029b",
+    "vehicle_id": "V034",
+    "date": "2021-10-06",
+    "reading": 79968.7,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "fb48f00e-2214-4fc8-a775-1ecbfaeb0159",
+    "vehicle_id": "V034",
+    "date": "2021-11-03",
+    "reading": 81344.8,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "359c2b34-2c26-4755-9c98-fa32861867f4",
+    "vehicle_id": "V035",
+    "date": "2021-01-01",
+    "reading": 80000.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "a9b9de5b-a7a6-4ba1-8d1e-89b832f564f1",
+    "vehicle_id": "V035",
+    "date": "2021-02-08",
+    "reading": 81776.5,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "7fd39e78-b109-47fd-8353-b902f697c981",
+    "vehicle_id": "V035",
+    "date": "2021-04-06",
+    "reading": 84615.0,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "87cefff8-f6e6-4369-9cdf-163d82fb6590",
+    "vehicle_id": "V035",
+    "date": "2021-05-08",
+    "reading": 85996.8,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "970e41b6-481b-4040-acc8-f2af6adeaae5",
+    "vehicle_id": "V035",
+    "date": "2021-06-24",
+    "reading": 88688.4,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "a5de0e0f-366b-4243-b017-e32601e820f0",
+    "vehicle_id": "V035",
+    "date": "2021-07-24",
+    "reading": 90000.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "d98f977c-d57b-414a-ab71-05a179cba746",
+    "vehicle_id": "V035",
+    "date": "2021-07-24",
+    "reading": 118000.0,
+    "unit": "km",
+    "source": "resale",
+    "notes": "Vehicle re-registered"
+  },
+  {
+    "id": "c051a45a-d028-4828-893f-c30832c9e8a7",
+    "vehicle_id": "V035",
+    "date": "2021-07-25",
+    "reading": 118000.0,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "25f27150-d1ba-4174-9bf4-6a2d68aaa1cb",
+    "vehicle_id": "V035",
+    "date": "2021-08-19",
+    "reading": 119349.1,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "923b6288-600b-401a-9b6a-9d0d5f5a9f3c",
+    "vehicle_id": "V035",
+    "date": "2021-09-26",
+    "reading": 121151.1,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "b30f858b-3877-460b-8702-6196d8c99d48",
+    "vehicle_id": "V035",
+    "date": "2021-11-09",
+    "reading": 123349.4,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "b260c967-84dc-4529-9ad6-90734f9a8c23",
+    "vehicle_id": "V036",
+    "date": "2021-01-01",
+    "reading": 24000.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "ffdb5810-7575-481d-82f1-895206c789e8",
+    "vehicle_id": "V036",
+    "date": "2021-02-27",
+    "reading": 26795.5,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "6df1be1e-d9de-45fc-a75f-2ed34203d50b",
+    "vehicle_id": "V036",
+    "date": "2021-04-28",
+    "reading": 30174.5,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "5a648b92-7e80-4888-962e-db98e2f4fe8b",
+    "vehicle_id": "V036",
+    "date": "2021-06-14",
+    "reading": 32577.9,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "0052ca20-a5a6-48c8-85b8-50a9794e50b0",
+    "vehicle_id": "V036",
+    "date": "2021-07-13",
+    "reading": 33986.3,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "f1f3c543-f0fc-45a3-a4f7-f27ec3fc7651",
+    "vehicle_id": "V036",
+    "date": "2021-08-12",
+    "reading": 34000.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "5de3be8c-08b5-40b5-94dc-53bf8be1b8e2",
+    "vehicle_id": "V036",
+    "date": "2021-08-12",
+    "reading": 59000.0,
+    "unit": "km",
+    "source": "resale",
+    "notes": "Vehicle re-registered"
+  },
+  {
+    "id": "f6062ff1-50bc-4fae-8808-c04b90e8a73a",
+    "vehicle_id": "V036",
+    "date": "2021-08-13",
+    "reading": 59000.0,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "2b60eb51-262e-4c08-91d9-0bf76bb6f432",
+    "vehicle_id": "V036",
+    "date": "2021-09-25",
+    "reading": 60938.4,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "5c802a02-82b0-4f3e-8eb4-d198efc67d25",
+    "vehicle_id": "V036",
+    "date": "2021-10-27",
+    "reading": 62519.2,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "f76d4e4c-b815-4a99-95b6-498662938cf3",
+    "vehicle_id": "V036",
+    "date": "2021-12-16",
+    "reading": 64710.3,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "1d826532-457c-4fb8-81f6-03c3c1b005a8",
+    "vehicle_id": "V037",
+    "date": "2020-06-01",
+    "reading": 54821.0,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "6699f872-bc7f-42dd-8c64-437d36e7b3cc",
+    "vehicle_id": "V037",
+    "date": "2020-07-06",
+    "reading": 55880.6,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "aaf89e29-c704-480b-a15c-46454309f514",
+    "vehicle_id": "V037",
+    "date": "2020-08-04",
+    "reading": 56764.1,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "38175110-62ed-48d9-badf-b67c6740d578",
+    "vehicle_id": "V037",
+    "date": "2020-09-30",
+    "reading": 58695.5,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "2656fdfe-bdc4-4880-a69f-3eb21687175a",
+    "vehicle_id": "V037",
+    "date": "2020-12-04",
+    "reading": 60625.4,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "05e9d97a-cfb7-4ef7-a6ea-4674d8ddcba0",
+    "vehicle_id": "V037",
+    "date": "2021-01-05",
+    "reading": 61666.0,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "e473f808-0ebc-4743-a322-cffd473460d3",
+    "vehicle_id": "V037",
+    "date": "2021-03-04",
+    "reading": 63721.4,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "9c4f33c7-dfaa-4aee-a86f-4fc992479449",
+    "vehicle_id": "V037",
+    "date": "2021-04-30",
+    "reading": 65697.1,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "963ec564-8134-4760-9935-b2a76cc38da1",
+    "vehicle_id": "V037",
+    "date": "2021-06-06",
+    "reading": 66965.6,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "7d312775-293a-4c29-be7d-eb92bbdcb3e4",
+    "vehicle_id": "V037",
+    "date": "2021-07-23",
+    "reading": 68428.8,
+    "unit": "Miles",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "d8e0b0ec-b3e6-42a9-b148-286c1b3b8fe4",
+    "vehicle_id": "V038",
+    "date": "2020-03-01",
+    "reading": 45255.4,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "dc1c5147-060d-4187-9bd0-a82d35e54aed",
+    "vehicle_id": "V038",
+    "date": "2020-03-30",
+    "reading": 46336.9,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "83ab851f-401c-4610-b7f1-91bdc21faf13",
+    "vehicle_id": "V038",
+    "date": "2020-05-13",
+    "reading": 47963.9,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "4ee8673b-ae9d-414e-a348-3067054b3fef",
+    "vehicle_id": "V038",
+    "date": "2020-07-06",
+    "reading": 49827.1,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "53ec0638-2b7c-4b3f-b1d4-9c1e499e42e7",
+    "vehicle_id": "V038",
+    "date": "2020-08-28",
+    "reading": 51752.3,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "d1470363-275b-4e76-9043-fbcf1073f2b7",
+    "vehicle_id": "V038",
+    "date": "2020-09-24",
+    "reading": 52702.8,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "9102c313-2a34-4299-8bf2-63de2892c58d",
+    "vehicle_id": "V038",
+    "date": "2020-10-22",
+    "reading": 53749.2,
+    "unit": "Miles",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "9a0f2eee-295b-4ec2-a183-d185d8273e88",
+    "vehicle_id": "V038",
+    "date": "2020-12-09",
+    "reading": 55518.9,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "38038b74-2d8d-435e-8e6e-cf76ccf5edb5",
+    "vehicle_id": "V039",
+    "date": "2020-01-01",
+    "reading": 59295.4,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "63190f99-8b4b-42e6-8c61-f647e2a268cd",
+    "vehicle_id": "V039",
+    "date": "2020-02-23",
+    "reading": 60783.2,
+    "unit": "Miles",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "1060b42c-42da-428e-9670-2a639da7a502",
+    "vehicle_id": "V039",
+    "date": "2020-04-16",
+    "reading": 62394.9,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "2ce241c5-67df-405d-bd64-d31dec89ac54",
+    "vehicle_id": "V039",
+    "date": "2020-06-13",
+    "reading": 64214.1,
+    "unit": "Miles",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "84978ff0-f15c-4f87-b0e0-5a80fdd6c0fe",
+    "vehicle_id": "V039",
+    "date": "2020-08-10",
+    "reading": 65670.1,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "6f61f31d-3441-4697-8106-1f1927c76d75",
+    "vehicle_id": "V039",
+    "date": "2020-10-13",
+    "reading": 67549.3,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "9ff2c264-f1e8-4333-a559-4ab2ea94fed0",
+    "vehicle_id": "V039",
+    "date": "2020-11-17",
+    "reading": 68494.0,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "a73430d9-25d0-45e1-b333-83913116ccd9",
+    "vehicle_id": "V039",
+    "date": "2021-01-04",
+    "reading": 70034.5,
+    "unit": "Miles",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "367b5201-5bf5-4564-b53f-e7418d7c2dc3",
+    "vehicle_id": "V039",
+    "date": "2021-02-21",
+    "reading": 71245.9,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "3c9e7e55-e118-4efb-912f-05ad97225522",
+    "vehicle_id": "V040",
+    "date": "2020-01-01",
+    "reading": 48353.4,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "22b7eb9d-7272-4513-a7b1-5d304109d93a",
+    "vehicle_id": "V040",
+    "date": "2020-02-16",
+    "reading": 50457.9,
+    "unit": "Miles",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "6eaa99c9-6817-4ea7-997e-65b8933a9cb1",
+    "vehicle_id": "V040",
+    "date": "2020-03-20",
+    "reading": 51966.2,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "5348c0bf-1ce5-48ec-858b-ea7c85a95cbe",
+    "vehicle_id": "V040",
+    "date": "2020-05-17",
+    "reading": 54087.5,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "615f950b-81b9-49a4-b0af-25ef6281a79f",
+    "vehicle_id": "V040",
+    "date": "2020-06-16",
+    "reading": 55171.2,
+    "unit": "Miles",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "2dcfeadc-ceed-4de4-8c18-3146a8d10e07",
+    "vehicle_id": "V040",
+    "date": "2020-08-07",
+    "reading": 57483.2,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "9911a6e9-41ba-4db3-be65-4a2327bd0d39",
+    "vehicle_id": "V040",
+    "date": "2020-10-03",
+    "reading": 59785.3,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "03fa0d25-b71b-445b-9845-689751b2840c",
+    "vehicle_id": "V040",
+    "date": "2020-11-20",
+    "reading": 61914.0,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "9a0b03b1-1623-4e54-99fc-3660f2f13049",
+    "vehicle_id": "V040",
+    "date": "2020-12-16",
+    "reading": 62816.4,
+    "unit": "Miles",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "a00478f5-382c-492e-8c7b-f108065c3c9c",
+    "vehicle_id": "V040",
+    "date": "2021-02-02",
+    "reading": 64969.1,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "4ad955c6-e603-4c56-ba66-f395de08e3de",
+    "vehicle_id": "V041",
+    "date": "2020-06-01",
+    "reading": 27233.8,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "ca0a810e-9d6d-470b-8d07-6b03fdf61903",
+    "vehicle_id": "V041",
+    "date": "2020-06-28",
+    "reading": 28325.5,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "85ce81be-3ea1-4f19-b010-088f8f091dbc",
+    "vehicle_id": "V041",
+    "date": "2020-08-18",
+    "reading": 30833.8,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "3cf4becd-cf7f-4326-9d46-39b884515b1c",
+    "vehicle_id": "V041",
+    "date": "2020-10-05",
+    "reading": 32855.9,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "977df02a-59b1-4015-ac16-74961879994b",
+    "vehicle_id": "V041",
+    "date": "2020-11-14",
+    "reading": 34865.6,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "82dc8450-8c23-4a5d-9564-72dd0a3f73ca",
+    "vehicle_id": "V041",
+    "date": "2021-01-06",
+    "reading": 37378.4,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "19b55164-1b40-4a83-962a-485c3f6ae8fa",
+    "vehicle_id": "V041",
+    "date": "2021-03-11",
+    "reading": 40188.3,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "872f7a89-16a0-4fdd-b253-c8bc69041d4e",
+    "vehicle_id": "V041",
+    "date": "2021-04-23",
+    "reading": 42338.4,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "13a5571b-c5aa-422d-9f3a-f1f17563c1c6",
+    "vehicle_id": "V041",
+    "date": "2021-06-15",
+    "reading": 44873.4,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "f74e4c6a-5d6a-4fbf-9d78-902b5af03eba",
+    "vehicle_id": "V042",
+    "date": "2020-06-01",
+    "reading": 57371.7,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "5f9bdaf6-e5c2-4b7a-98b1-cd614a0439a3",
+    "vehicle_id": "V042",
+    "date": "2020-07-06",
+    "reading": 58709.6,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "46c28206-cb2b-4aee-ba37-0d388b6dac4d",
+    "vehicle_id": "V042",
+    "date": "2020-08-17",
+    "reading": 60112.3,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "2eaf43b9-5785-4f4d-9fbd-510a55c4fe52",
+    "vehicle_id": "V042",
+    "date": "2020-10-09",
+    "reading": 61929.8,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "0834a3bd-ce35-4310-ac4d-93ca23f43ad0",
+    "vehicle_id": "V042",
+    "date": "2020-12-05",
+    "reading": 63816.5,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "e04ee1c9-1350-482b-90c1-279938c3ad27",
+    "vehicle_id": "V042",
+    "date": "2021-01-08",
+    "reading": 64938.0,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "19180186-47f8-4a07-9482-8d74ffe7894b",
+    "vehicle_id": "V042",
+    "date": "2021-03-01",
+    "reading": 66623.2,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "e93a8e11-26ec-4c85-a31f-d9c2377d3e1e",
+    "vehicle_id": "V042",
+    "date": "2021-03-31",
+    "reading": 67756.0,
+    "unit": "Miles",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "50ebff1c-498e-464b-93e7-25b173c463c1",
+    "vehicle_id": "V043",
+    "date": "2021-02-01",
+    "reading": 40000.0,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "58b16b37-f584-4475-8b1e-5d16b7df16bb",
+    "vehicle_id": "V043",
+    "date": "2021-03-06",
+    "reading": 40988.3,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "41a6d089-a5b9-4330-84fd-18dea99424ec",
+    "vehicle_id": "V043",
+    "date": "2021-04-30",
+    "reading": 43106.8,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "b60b719e-8959-4d65-9271-ae8d39f8863c",
+    "vehicle_id": "V043",
+    "date": "2021-06-22",
+    "reading": 45206.8,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "55602d21-22cc-4e9b-93fc-7820e8b2a532",
+    "vehicle_id": "V043",
+    "date": "2021-08-25",
+    "reading": 47465.4,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "39314aca-b984-4bfc-aa7d-89effa7779eb",
+    "vehicle_id": "V043",
+    "date": "2021-09-24",
+    "reading": 45000.0,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "6f82074b-4c99-4094-8573-a97d68e40974",
+    "vehicle_id": "V043",
+    "date": "2021-09-24",
+    "reading": 45500.0,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "47a41e62-24f8-4411-9645-9824f98d1b2d",
+    "vehicle_id": "V043",
+    "date": "2021-09-25",
+    "reading": 45500.0,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "2247195d-5b49-41f4-af3d-fd9c2568af23",
+    "vehicle_id": "V043",
+    "date": "2021-11-07",
+    "reading": 46886.9,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "81679abd-4907-4dc5-b0ee-1b6937332d46",
+    "vehicle_id": "V043",
+    "date": "2021-12-17",
+    "reading": 48268.9,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "de81035e-c405-4621-9d51-d655fc5d666f",
+    "vehicle_id": "V043",
+    "date": "2022-01-30",
+    "reading": 49964.4,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "732d281e-c70e-4a63-b50b-1fce1e812756",
+    "vehicle_id": "V044",
+    "date": "2021-02-01",
+    "reading": 67000.0,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "c4d121c6-8968-4094-9767-96948dd14bc5",
+    "vehicle_id": "V044",
+    "date": "2021-03-16",
+    "reading": 68536.9,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "d36d4f3a-4be1-4d69-8e0f-205e14ddd160",
+    "vehicle_id": "V044",
+    "date": "2021-05-07",
+    "reading": 70446.7,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "25a6b36d-bd40-4a66-8eb2-7de168195636",
+    "vehicle_id": "V044",
+    "date": "2021-06-01",
+    "reading": 71327.8,
+    "unit": "Miles",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "3cad1533-6561-4a6f-afae-7b74de843581",
+    "vehicle_id": "V044",
+    "date": "2021-08-04",
+    "reading": 73277.3,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "71323a86-3193-4b7b-8a45-34d92595cd1f",
+    "vehicle_id": "V044",
+    "date": "2021-09-03",
+    "reading": 72000.0,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "ced74bd6-34b2-4249-a905-e59c5b4881bc",
+    "vehicle_id": "V044",
+    "date": "2021-09-03",
+    "reading": 72510.0,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "9da2c46c-0a0e-46e9-a1e0-9d5a04a2d79a",
+    "vehicle_id": "V044",
+    "date": "2021-09-04",
+    "reading": 72510.0,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "3ff27151-1bf0-4b6a-b5cc-b664393ec87f",
+    "vehicle_id": "V044",
+    "date": "2021-11-02",
+    "reading": 74507.1,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "6c38f4e9-f255-4f97-9507-c541b9844599",
+    "vehicle_id": "V044",
+    "date": "2021-12-29",
+    "reading": 76228.9,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "ff45eda0-5c55-4084-be03-a7614b0bc758",
+    "vehicle_id": "V044",
+    "date": "2022-02-24",
+    "reading": 78511.8,
+    "unit": "Miles",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "b7b8d19a-90c9-4ac4-b3c1-f2cf7347d127",
+    "vehicle_id": "V045",
+    "date": "2021-02-01",
+    "reading": 25000.0,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "18277425-494e-42aa-827f-b0f97ba63b09",
+    "vehicle_id": "V045",
+    "date": "2021-03-13",
+    "reading": 26208.6,
+    "unit": "Miles",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "2d4f1298-8e54-4acd-8eb2-b7b50903fdc1",
+    "vehicle_id": "V045",
+    "date": "2021-05-17",
+    "reading": 28373.4,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "04fd59f9-b1d0-4683-ba12-d36ec456bfab",
+    "vehicle_id": "V045",
+    "date": "2021-06-17",
+    "reading": 29566.0,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "3b35c9fb-ff4c-4bbf-b6d0-641373265c7a",
+    "vehicle_id": "V045",
+    "date": "2021-08-18",
+    "reading": 32049.0,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "2f76afc1-a553-49a4-8b8a-b8c4b7a4230f",
+    "vehicle_id": "V045",
+    "date": "2021-09-17",
+    "reading": 30000.0,
+    "unit": "Miles",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "a5209028-7ff6-41af-ba24-5bfd3ef97e2d",
+    "vehicle_id": "V045",
+    "date": "2021-09-17",
+    "reading": 30800.0,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "21913154-3252-40a9-a6f1-96fad60caf1b",
+    "vehicle_id": "V045",
+    "date": "2021-09-18",
+    "reading": 30800.0,
+    "unit": "Miles",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "1892bba5-333e-4373-9c1f-462bad7f54bf",
+    "vehicle_id": "V045",
+    "date": "2021-11-22",
+    "reading": 32759.0,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "10d169c6-c8ba-4ab9-b95e-0275820b5f35",
+    "vehicle_id": "V045",
+    "date": "2021-12-28",
+    "reading": 33846.6,
+    "unit": "Miles",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "980e5eef-8a0b-4bd1-9f46-aca7a841bae4",
+    "vehicle_id": "V045",
+    "date": "2022-01-30",
+    "reading": 35135.2,
+    "unit": "Miles",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "dae2ea65-9198-4d6a-b666-3fb2ba184c18",
+    "vehicle_id": "V046",
+    "date": "2022-11-01",
+    "reading": 4546.4,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "5e3c9581-392b-4563-ba25-110b2e9d3ff9",
+    "vehicle_id": "V046",
+    "date": "2022-11-29",
+    "reading": 5732.4,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "808eb8ce-eb2d-4f88-a33e-af129036b0ac",
+    "vehicle_id": "V046",
+    "date": "2023-01-14",
+    "reading": 7390.6,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "e1cf9e29-b6a0-42f5-86b4-50467629fa34",
+    "vehicle_id": "V046",
+    "date": "2023-02-25",
+    "reading": 8979.5,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "beba7570-3f97-403c-9ced-b9863f15312d",
+    "vehicle_id": "V046",
+    "date": "2023-03-29",
+    "reading": 10143.3,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "fdc11327-6b44-4a20-97fa-b33c063b3ed8",
+    "vehicle_id": "V046",
+    "date": "2023-05-16",
+    "reading": 11834.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "4f405a31-5d60-4324-8e90-121e0c16597c",
+    "vehicle_id": "V046",
+    "date": "2023-07-07",
+    "reading": 13937.7,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "15ae7567-680a-456a-ba23-91f3e5bf7403",
+    "vehicle_id": "V047",
+    "date": "2022-02-01",
+    "reading": 5497.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "1722d728-014f-47e2-ab53-d884db41153f",
+    "vehicle_id": "V047",
+    "date": "2022-03-17",
+    "reading": 8069.5,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "342d0e7c-9b03-44c8-9374-0f83e70a9c19",
+    "vehicle_id": "V047",
+    "date": "2022-05-09",
+    "reading": 11070.7,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "adacf35d-79f1-41fb-bca2-71d37a1b0830",
+    "vehicle_id": "V047",
+    "date": "2022-07-11",
+    "reading": 14286.2,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "ef2dc8df-4490-4686-976f-2b20395a0c5e",
+    "vehicle_id": "V047",
+    "date": "2022-09-01",
+    "reading": 16769.8,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "f35b2bc0-3329-4dc5-b9cc-3dfa3193cd75",
+    "vehicle_id": "V047",
+    "date": "2022-10-06",
+    "reading": 18607.2,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "f27a92a2-2894-45bd-85b4-2e5a08f40984",
+    "vehicle_id": "V047",
+    "date": "2022-11-28",
+    "reading": 21902.6,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "be7b81fe-2953-443c-9aa1-dce8cec6d1bb",
+    "vehicle_id": "V047",
+    "date": "2023-01-14",
+    "reading": 24744.6,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "ab865627-6f03-437d-928f-dfe73e328954",
+    "vehicle_id": "V048",
+    "date": "2022-10-01",
+    "reading": 6070.1,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "e0b6f724-2926-4da6-9688-5ee2d8f944d5",
+    "vehicle_id": "V048",
+    "date": "2022-11-23",
+    "reading": 8862.7,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "6cebe74c-eb99-43bf-8326-363c09d31897",
+    "vehicle_id": "V048",
+    "date": "2023-01-10",
+    "reading": 11230.1,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "89426384-2a2c-4745-8be5-c066af668ed9",
+    "vehicle_id": "V048",
+    "date": "2023-02-27",
+    "reading": 13548.8,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "f56ff88b-21f2-4577-b758-68b01d95d137",
+    "vehicle_id": "V048",
+    "date": "2023-04-21",
+    "reading": 15923.3,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "48ca67a5-9f57-4305-858b-6b6902ae3260",
+    "vehicle_id": "V048",
+    "date": "2023-05-20",
+    "reading": 17437.5,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "81cfe8ad-66e0-4633-9f59-bba9eb8f2b24",
+    "vehicle_id": "V049",
+    "date": "2022-10-01",
+    "reading": 4004.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "318697fa-27fa-4541-882c-93b50ba63c8f",
+    "vehicle_id": "V049",
+    "date": "2022-11-26",
+    "reading": 7446.1,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "6fea18d7-8201-48a7-8555-821809706e20",
+    "vehicle_id": "V049",
+    "date": "2023-01-02",
+    "reading": 9631.4,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "2b798ec3-c1b3-4aae-9520-a543b619afbc",
+    "vehicle_id": "V049",
+    "date": "2023-02-03",
+    "reading": 11457.7,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "59c1933c-ae29-4d68-9e8f-c1694f161cde",
+    "vehicle_id": "V049",
+    "date": "2023-03-08",
+    "reading": 13531.1,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "f75ded90-fb5e-448c-9d28-9e74317b8b83",
+    "vehicle_id": "V049",
+    "date": "2023-04-06",
+    "reading": 15265.4,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "f3429289-3c00-4180-9256-0a59a9c91a67",
+    "vehicle_id": "V049",
+    "date": "2023-05-29",
+    "reading": 18508.1,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "4cc706f1-f29a-467c-bd57-165027606403",
+    "vehicle_id": "V049",
+    "date": "2023-07-04",
+    "reading": 20364.9,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "d8e9d814-e076-4c69-b6f2-47000adeef39",
+    "vehicle_id": "V050",
+    "date": "2022-06-01",
+    "reading": 8756.3,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "2f16998f-3971-433e-b418-b359a9e4ada6",
+    "vehicle_id": "V050",
+    "date": "2022-07-31",
+    "reading": 12722.5,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "fc4636ae-a3ca-416f-b3ca-75492ca9b3c2",
+    "vehicle_id": "V050",
+    "date": "2022-09-02",
+    "reading": 14482.9,
+    "unit": "km",
+    "source": "insurance",
+    "notes": null
+  },
+  {
+    "id": "d60658f0-ced5-47ce-b491-2cea7a3c232f",
+    "vehicle_id": "V050",
+    "date": "2022-11-05",
+    "reading": 18564.6,
+    "unit": "km",
+    "source": "resale",
+    "notes": null
+  },
+  {
+    "id": "62ffe119-3165-4d92-a1d7-5cf1ef83fe49",
+    "vehicle_id": "V050",
+    "date": "2022-12-05",
+    "reading": 20380.7,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "e3d37ed6-b267-42f7-b435-51859d9db193",
+    "vehicle_id": "V050",
+    "date": "2023-01-03",
+    "reading": 22071.7,
+    "unit": "km",
+    "source": "fleet",
+    "notes": null
+  },
+  {
+    "id": "b63844d1-2dea-482a-8979-b4921d85118d",
+    "vehicle_id": "V050",
+    "date": "2023-02-16",
+    "reading": 24875.9,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "571b3abe-983a-47e1-a84a-5ced7e092733",
+    "vehicle_id": "V050",
+    "date": "2023-04-07",
+    "reading": 28179.8,
+    "unit": "km",
+    "source": "inspection",
+    "notes": null
+  },
+  {
+    "id": "74cded07-87a2-4120-a701-95e94f6f2a15",
+    "vehicle_id": "V050",
+    "date": "2023-06-01",
+    "reading": 31475.8,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "7143c7c6-6844-4e9a-8591-ec1b856fcf31",
+    "vehicle_id": "V001",
+    "date": "2025-03-15",
+    "reading": 999000.0,
+    "unit": "km",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "81688c71-f74d-4feb-8c2b-c8a444dde3ad",
+    "vehicle_id": "V053",
+    "date": "2025-01-01",
+    "reading": 50000.0,
+    "unit": "mi",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "01114b8f-bfae-44b8-a5f3-35dfd2dd2a3c",
+    "vehicle_id": "V053",
+    "date": "2025-03-01",
+    "reading": 52000.0,
+    "unit": "mi",
+    "source": "service",
+    "notes": null
+  },
+  {
+    "id": "535ccc47-f839-4c52-8d02-88b228bd0c5a",
+    "vehicle_id": "V053",
+    "date": "2025-06-01",
+    "reading": 54000.0,
+    "unit": "mi",
+    "source": "service",
+    "notes": null
+  }
+]

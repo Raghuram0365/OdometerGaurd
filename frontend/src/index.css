@@ -1,0 +1,162 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: #080812;
+    font-family: "Inter", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0d0d1e;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2d2d5e;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #e63017;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/[0.04] backdrop-blur-md border border-white/[0.08] rounded-2xl transition-all duration-300;
+  }
+
+  .glass-card-hover {
+    @apply glass-card hover:bg-white/[0.07] hover:border-white/[0.15] hover:shadow-lg hover:shadow-brand-900/20;
+  }
+
+  .glass-card:hover {
+    @apply bg-white/[0.06] border-white/[0.12];
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-4 py-2.5 bg-brand-600 hover:bg-brand-500
+           text-white text-sm font-medium rounded-xl transition-all duration-200
+           focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2
+           focus:ring-offset-surface-900 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-4 py-2.5 bg-white/[0.06] hover:bg-white/[0.10]
+           border border-white/[0.10] text-white text-sm font-medium rounded-xl
+           transition-all duration-200 focus:outline-none focus:ring-2
+           focus:ring-brand-500 focus:ring-offset-2 focus:ring-offset-surface-900;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold;
+  }
+
+  .badge-critical {
+    @apply badge bg-red-500/20 text-red-300 ring-1 ring-red-500/30;
+  }
+  .badge-high {
+    @apply badge bg-orange-500/20 text-orange-300 ring-1 ring-orange-500/30;
+  }
+  .badge-medium {
+    @apply badge bg-amber-500/20 text-amber-300 ring-1 ring-amber-500/30;
+  }
+  .badge-low {
+    @apply badge bg-emerald-500/20 text-emerald-300 ring-1 ring-emerald-500/30;
+  }
+
+  .input {
+    @apply w-full px-4 py-2.5 bg-white/[0.05] border border-white/[0.10] rounded-xl
+           text-white text-sm placeholder-slate-500
+           focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent
+           focus:bg-white/[0.08] hover:bg-white/[0.07]
+           transition-all duration-200 backdrop-blur-sm;
+  }
+
+  .input:disabled {
+    @apply opacity-50 cursor-not-allowed;
+  }
+
+  /* Select dropdown styling */
+  select.input {
+    @apply appearance-none cursor-pointer pr-10 bg-gradient-to-r from-white/[0.05] to-white/[0.04];
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%2394a3b8' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'%3E%3C/path%3E%3C/svg%3E");
+    background-position: right 0.75rem center;
+    background-repeat: no-repeat;
+    background-size: 1.25em 1.25em;
+  }
+
+  select.input:hover {
+    @apply bg-white/[0.09] border-white/[0.20];
+  }
+
+  select.input:focus {
+    @apply bg-white/[0.12] border-brand-500;
+  }
+
+  /* Style option elements in the dropdown */
+  select.input option {
+    @apply bg-surface-800 text-white;
+    color: white;
+    background-color: #1a1a2e;
+  }
+
+  select.input option:checked {
+    @apply bg-brand-600 text-white;
+    background: linear-gradient(#4338ca, #4338ca);
+    background-color: #4338ca;
+  }
+
+  select.input option:hover {
+    background: #2d2d5e;
+  }
+
+  .section-title {
+    @apply text-lg font-semibold text-white tracking-tight;
+  }
+
+  .stat-value {
+    @apply text-3xl font-bold text-white tabular-nums;
+  }
+
+  .stat-label {
+    @apply text-sm text-slate-400 font-medium;
+  }
+}
+
+/* Recharts overrides */
+.recharts-cartesian-grid line {
+  stroke: rgba(255, 255, 255, 0.06) !important;
+}
+.recharts-text {
+  fill: #94a3b8 !important;
+  font-size: 12px !important;
+}
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+  background: rgba(13, 13, 30, 0.95) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 12px !important;
+  backdrop-filter: blur(16px);
+}

@@ -1,0 +1,11 @@
+vehicle_id,date,reading,unit,source,notes
+V001,2025-09-01,94000,km,service,Annual service
+V001,2025-06-01,91000,km,inspection,Pre-summer check
+V002,2025-08-15,71000,km,service,Brake replacement
+V005,2025-07-20,55000,km,fleet,Quarterly inspection
+V010,2025-03-10,48500,km,service,Oil change
+V010,2025-01-05,46000,km,inspection,New year check
+V015,2025-05-22,82000,km,resale,Seller inspection
+V020,2025-09-12,33000,km,service,Warranty check
+V021,2025-08-01,195000,km,fleet,Fleet rotation
+V022,2025-06-30,210000,km,fleet,Major service
